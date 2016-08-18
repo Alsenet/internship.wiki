@@ -1,8 +1,11 @@
 # Welcome to the Index of the internship wiki!
 ## Mapillary
-[[Mapillary tags and Photo Sphere XMP Metadata]]  
+[[Mapillary tags]]  
+[[Photo Sphere XMP Metadata]]  
 [[Automation Scripts]]  
+
 ## Google (maps and streetview)
+[[Photo Sphere XMP Metadata]]  
 
 ## Freepano
 [[Setup and configuration]]  
