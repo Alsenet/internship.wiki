@@ -1,1 +1,1 @@
-Welcome to the internship wiki!
+[[Index]]
