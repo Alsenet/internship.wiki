@@ -7,34 +7,34 @@ Once you are there you can use the example implementation in freepano/example to
 
 To create panoramas tiles needed for freepano use the bin/pyramid.sh.
 
-The pictures still have to be configured in the freepano/<example>/js/main.js
+The pictures still have to be configured in the freepano/example/js/main.js
 
 or can be configured in an extra file for example by creating a js/panorama_list.js
-`panorama_list.js:
-    var panorama_list={
-    /*  optionnel    
-        defaults: {
-    	(...)
-        },
-        initialImage: '1403179809_224762',
-    */
-        images: {
-    	(...)
-        }
-    }`
+`panorama_list.js:  
+    var panorama_list={  
+    /*  optionnel      
+        defaults: {  
+    	(...)  
+        },  
+        initialImage: '1403179809_224762',  
+    */  
+        images: {  
+    	(...)  
+        }  
+    }`  
 adding it in the script list in the html.index before main.js:
-`'<script src="js/panorama_list.js"></script>'`
-and adding 
-    `$('#pano').panorama({
-     (....)
-        list: panorama_list
-    (...)
-    });`
-or
-    `list: $.extend({
-        defaults: {
-        },
-        initialImage: ....
-    }, panorama_list),`
-into main.js .
+`'<script src="js/panorama_list.js"></script>'`  
+and adding   
+    `$('#pano').panorama({  
+     (....)  
+        list: panorama_list  
+    (...)  
+    });`  
+or  
+    `list: $.extend({  
+        defaults: {  
+        },  
+        initialImage: ....  
+    }, panorama_list),`  
+into main.js .  
 
