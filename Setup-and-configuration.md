@@ -30,16 +30,20 @@ or can be configured in an extra file for example by creating a js/panorama_list
 adding it in the script list in the html.index before main.js:
 `'<script src="js/panorama_list.js"></script>'`  
 and adding   
+
     $('#pano').panorama({  
      (....)  
         list: panorama_list  
     (...)  
     });  
+
 or  
+
     list: $.extend({  
         defaults: {  
         },  
         initialImage: ....  
     }, panorama_list),`  
+
 into main.js .  
 
