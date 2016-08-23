@@ -1,3 +1,4 @@
+## Freepano
 [Documentation here](https://github.com/3d4pi/freepano/wiki/Home/_edit) 
 Setup a webserver, for example apache (opening in firefox does also seem to work without server) and Clone the repository using the command with **--recursive**:
 
