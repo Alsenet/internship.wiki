@@ -3,7 +3,7 @@
 
 ## Mapillary
 [[Mapillary tags]]  
-[[Photo Sphere XMP Metadata]]
+[[Photo Sphere XMP Metadata]]  
 [Automation Scripts](Automation Scripts#mapillary)
 
 ## Google (maps and streetview)
