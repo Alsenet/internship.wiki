@@ -1,4 +1,6 @@
 # Welcome to the Index of the internship wiki!
+## Camera
+
 ## Mapillary
 [[Mapillary tags]]  
 [[Photo Sphere XMP Metadata]]  
