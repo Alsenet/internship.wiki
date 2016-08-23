@@ -10,8 +10,8 @@ To create panoramas tiles needed for freepano use the bin/pyramid.sh.
 The pictures still have to be configured in the freepano/example/js/main.js
 
 or can be configured in an extra file for example by creating a js/panorama_list.js
-$panorama_list.js:  
- $   var panorama_list={  
+    $panorama_list.js:  
+    $   var panorama_list={  
   $  /*  optionnel      
    $     defaults: {  
     $	(...)  
@@ -21,7 +21,7 @@ $    */
 $        images: {  
 $   	(...)  
 $        }  
-$    }`  
+$    }
 adding it in the script list in the html.index before main.js:
 `'<script src="js/panorama_list.js"></script>'`  
 and adding   
