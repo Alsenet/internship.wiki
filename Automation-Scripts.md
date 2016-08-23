@@ -31,8 +31,15 @@ The Script dependencies:
   
 ### Freepano  
   
-configfromexif.sh will created need data for freepan from exif, insert it in line 428 of js/main.js (so beware and 
-check if it still the right line before using) and apply pyramide.sh for all pictures in the folder
+configfromexif.sh will created need data for freepano from exif, insert it in line 3 of js/panorama_list.js that should look like:
+
+var panorama_list={  
+ images: {
+	(...)
+    }
+}
+
+ and apply pyramide.sh for all pictures in the folder. For more info about how to implement js/panorama_list.js go [here](https://github.com/Alsenet/internship/wiki/Setup-and-configuration#freepano)
 Also needs some manual fixing for last and first picture for the arrows…  
   
 ‣Dependencies:  
