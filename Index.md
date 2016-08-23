@@ -11,7 +11,7 @@
 
 ## Freepano
 [[Setup and configuration]]  
-(Automation Scripts)[Automation Scripts#freepano]  
+[Automation Scripts](Automation Scripts#freepano)  
 
 ## STIG
 [[SITG: Download data and usage for exemple in OsmAnd]]  
