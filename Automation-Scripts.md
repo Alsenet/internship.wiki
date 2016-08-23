@@ -39,8 +39,9 @@ var panorama_list={
     }
 }
 
- and apply pyramide.sh for all pictures in the folder. For more info about how to implement js/panorama_list.js go [here](https://github.com/Alsenet/internship/wiki/Setup-and-configuration#freepano)
-Also needs some manual fixing for last and first picture for the arrows…  
+ and apply pyramide.sh for all pictures in the folder. 
+
+For more info about how to implement js/panorama_list.js go [here](https://github.com/Alsenet/internship/wiki/Setup-and-configuration#freepano).
   
 ‣Dependencies:  
 •Different bash tools   
