@@ -12,34 +12,33 @@ The script [configfromexif.sh](https://github.com/Alsenet/internship/wiki/Automa
 
 To create panoramas tiles needed for freepano use the bin/pyramid.sh.
 
-The pictures still have to be configured to have arrows and to be shown in the freepano/example/js/main.js it should look something like this (you can find a lot of the different extra possiblities in js/main.js file of the example):
+The pictures still have to be configured to have arrows and to be shown in the freepano/example/js/main.js it should look something like this (you can find a lot of the different extra possiblities in js/main.js file in the example folder):
 
-   '1462367470_531397': {
-            dirName: 'panoramas/result_1462367470_531397-0-25-1',
-            coords: {
-              lon: 7.04097666666667,
-              lat: 46.881005,
-            },
-            arrow: {
-              list: {
-                0: {
-                  coords: {
-                    lon: -180,
-                    lat: -4
-                  },
-                  target: '1462367471_031397'
-                },
-                1: {
-                  coords: {
-                    lon: -0,
-                    lat: -24
-                  },
-                  target: '1462367470_031397'
-                }
-              }
-            }
-          },
-
+    '1462367470_531397': {
+             dirName: 'panoramas/result_1462367470_531397-0-25-1',
+             coords: {
+               lon: 7.04097666666667,
+               lat: 46.881005,
+             },
+             arrow: {
+               list: {
+                 0: {
+                   coords: {
+                     lon: -180,
+                     lat: -4
+                   },
+                   target: '1462367471_031397'
+                 },
+                 1: {
+                   coords: {
+                     lon: -0,
+                     lat: -24
+                   },
+                   target: '1462367470_031397'
+                 }
+               }
+             }
+           },
 
 It can also be configured in an extra file for example by creating a js/panorama_list.js
    
