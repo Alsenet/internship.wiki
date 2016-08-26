@@ -1,6 +1,6 @@
 # Welcome to the Index of the internship wiki!
 ## Camera and other
-Fix missing GPS
+[[Fix missing GPSin exif]]
 ## Mapillary
 [[Mapillary tags]]  
 [[Photo Sphere XMP Metadata]]  
