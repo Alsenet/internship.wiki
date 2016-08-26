@@ -1,1 +1,1 @@
-#REDIRECT [[Index]]
+#REDIRECT[[Index]]
