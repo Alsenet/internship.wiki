@@ -1,3 +1,3 @@
 ---
-redirect_from: "/Index"
+redirect_from: "Index"
 ---
