@@ -1,1 +1,3 @@
-#REDIRECT[[Index]]
+---
+redirect_from: "/Index"
+---
