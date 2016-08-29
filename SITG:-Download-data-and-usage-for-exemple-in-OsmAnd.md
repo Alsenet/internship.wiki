@@ -9,7 +9,8 @@ Once you have download the the data from the website unzip it, inside you will f
 The .kmz file can be shown on different maps such as Marble.
 
 To transform them to a other format you can to use (kmz files have to be unziped first to get kml files) `gpsbabel` for example into an osm file: 
-`gpsbabel -i kml -f my_places.kml -f my_places2.kml -o osm,tagnd="man_made:survey_point",created_by=SITG -F my_places.osm `
+
+     gpsbabel -i kml -f my_places.kml -f my_places2.kml -o osm,tagnd="man_made:survey_point",created_by=SITG -F my_places.osm 
 
 For OsmAsd make shure the tag 
 
