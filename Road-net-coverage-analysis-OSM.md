@@ -1,6 +1,6 @@
 To analyse the coverage of roads in km you can use a tool called [osm-lenght-2.pl](http://svn.openstreetmap.org/applications/utils/filter/osm-length/osm-length-2.pl) which can will calculate the kilometer number of roads in an .osm file.
 
-To get one of these files you have to extract a part of the map to analyse for example in josm and save it. (or you can download it on a service like extract.bbbike.org/ or http://download.geofabrik.de/europe/switzerland.html.
+To get one of these files you have to extract a part of the map to analyse for example in josm and save it. (or you can download it on a service like http://extract.bbbike.org/ or http://download.geofabrik.de/europe/switzerland.html.
 
 Once downloaded just run osm-length-2.pl on the file it will give you a list similar to this(Canton de Genève 31.8.2016):
 
