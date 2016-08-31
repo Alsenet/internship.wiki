@@ -1,8 +1,8 @@
 # Welcome to the Index of the internship wiki!
 ## Camera and other
-[[Fix missing GPS in exif]]
+[[Fix missing GPS in exif]]   
 [[Road net coverage analysis OSM]]
-[[Camera Usage]]
+[[Camera Usage]]    
 
 ## Mapillary
 [[Mapillary tags]]  
