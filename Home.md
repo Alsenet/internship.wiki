@@ -8,6 +8,7 @@
 [[Mapillary tags]]  
 [[Photo Sphere XMP Metadata]]  
 [Automation Scripts](Automation Scripts#mapillary)
+[[Implementation of mapillary in a Website: Mapillary-js]]
 
 ## Google (maps and streetview)
 [[Photo Sphere XMP Metadata]]  
