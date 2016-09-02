@@ -1,0 +1,7 @@
+==General usage recommendation    ==
+
+• Keep arms close to your body  
+• It is OK if the camera moves around slightly when walking it has a Gyroscope so the tilt can be adapted in post processing
+• Don’t forget that the camera is higher than you so you cannot pass evrywhere
+• Check battery levels regularly, it goes down fast at the end  
+• It is very practical to use OSMand on your phone to have a map of the ways if they are maped and know where you passed already
