@@ -1,6 +1,6 @@
 # Welcome to the Index of the internship wiki!
 ## Camera and other
-[[Objects and information that can be extracted out of Panoramas and Photogrammetry to OpenStreetMap]] 
+[[Objects and information that can be extracted out of Panoramas and Photogrammetry to OpenStreetMap]]  
 [[Fix missing GPS in exif]]   
 [[Road net coverage analysis OSM]]   
 [[Camera Usage]]    
