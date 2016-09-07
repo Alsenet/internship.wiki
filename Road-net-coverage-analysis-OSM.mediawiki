@@ -6,7 +6,7 @@ To get only the content in exact boundaries (josm and others will only download 
 
      osmosis --read-pbf file="./switzerland-latest.osm.pbf" --bounding-polygon file="geneve.poly" --write-xml file="geneve.osm"
 
-Once downloaded just run osm-length-2.pl on the file it will give you a list similar to this (Canton de Genève 7.09.2016):
+Once generated just run osm-length-2.pl on the file it will give you a list similar to this (Canton de Genève 7.09.2016):
 <pre>
                   15622387m
 service            1302898m
@@ -37,6 +37,7 @@ escape                 117m
 TOTAL             20306703m
 
 </pre>
+(Ville de Genève 7.09.2016):
 <pre>
                    1600885m
 service             177438m
