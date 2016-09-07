@@ -1,0 +1,39 @@
+To analyse the coverage of roads in km you can use a tool called [http://svn.openstreetmap.org/applications/utils/filter/osm-length/osm-length-2.pl osm-lenght-2.pl]  which can will calculate the kilometer number of roads in an .osm file.
+
+To get one of these files you have to extract a part of the map to analyse for example in josm and save it. (or you can download it on a service like http://extract.bbbike.org/ or http://download.geofabrik.de/europe/switzerland.html.
+
+To get only the content in exact boundaries (josm and others will only download in squares or in hand defined polygones) Download from http://download.geofabrik.de the .pbf of the region containing the boundary, then download a polygon of the boundary on http://polygons.openstreetmap.fr/ . Finally run:
+
+     osmosis --read-pbf file="./switzerland-latest.osm.pbf" --bounding-polygon file="geneve.poly" --write-xml file="geneve.osm"
+
+Once downloaded just run osm-length-2.pl on the file it will give you a list similar to this (Canton de Genève 31.8.2016):
+<pre>
+                  15622387m
+service            1302898m
+track               787510m
+residential         573470m
+footway             412427m
+unclassified        342670m
+tertiary            291613m
+path                258072m
+secondary           175234m
+pedestrian          159137m
+cycleway            118149m
+primary              84469m
+motorway             70467m
+motorway_link        27879m
+living_street        23406m
+corridor             15533m
+steps                11805m
+trunk                11169m
+primary_link          8276m
+secondary_link        3515m
+tertiary_link         2789m
+raceway               2426m
+bridleway              657m
+platform               375m
+construction           240m
+escape                 117m
+TOTAL             20306703m
+
+</pre>
