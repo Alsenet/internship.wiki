@@ -19,9 +19,9 @@ Basically anything worth mapping that you can see and pinpoint from the pictures
 • Entrances to buildings
 • Road Access rights (pedestrian, cars , bicycles), Road quality, Road Materials …
 Well and a lot more see the wiki of openstreet map for exact information on available tags and there usage: https://wiki.openstreetmap.org/wiki/Tags
-===From Photometry===
-Photometry is perfect to get or correct and exact position of any object when mapping.
+===From Photogrammetry===
+Photogrammetry is perfect to get or correct and exact position of any object when mapping.
 
 You can use it to get the height, width Lenght of objects like Buildings, bridges or roads.
 
-With a detailey 3d construction you can also split a building in parts and start mapping Buildings in more details.
+With a detailed 3d construction you can also split a building in parts and start mapping Buildings in more details.
