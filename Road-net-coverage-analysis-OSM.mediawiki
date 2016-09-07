@@ -6,7 +6,7 @@ To get only the content in exact boundaries (josm and others will only download 
 
      osmosis --read-pbf file="./switzerland-latest.osm.pbf" --bounding-polygon file="geneve.poly" --write-xml file="geneve.osm"
 
-Once downloaded just run osm-length-2.pl on the file it will give you a list similar to this (Canton de Genève 31.8.2016):
+Once downloaded just run osm-length-2.pl on the file it will give you a list similar to this (Canton de Genève 7.09.2016):
 <pre>
                   15622387m
 service            1302898m
@@ -36,4 +36,26 @@ construction           240m
 escape                 117m
 TOTAL             20306703m
 
+</pre>
+<pre>
+                   1600885m
+service             177438m
+footway             119376m
+residential         105991m
+pedestrian           73966m
+secondary            34586m
+tertiary             34355m
+primary              15995m
+cycleway             14478m
+path                 13973m
+unclassified         12007m
+living_street         9013m
+steps                 3902m
+track                 3092m
+secondary_link         469m
+primary_link           464m
+tertiary_link          295m
+construction           170m
+platform               136m
+TOTAL              2220600m
 </pre>
