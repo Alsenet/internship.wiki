@@ -1,0 +1,27 @@
+==Objects and information that can be extracted==
+First of all there are a few editors for osm the most used being [http://www.openstreetmap.org/edit iD] and [https://josm.openstreetmap.de/ Josm] see some Statistics on http://merkaartor.be/p/stats .
+
+You can add points lines and areas on openstreetmap and add different tags to give those an specific identity.
+
+===From Panoramas===
+Basically anything worth mapping that you can see and pinpoint from the pictures these include unmaped:
+• Ways and streets
+• Buildings
+• Names of street, roads, monuments, buildings, etc.
+• Addresses
+• Street signs
+• Green Areas
+• Trees
+• Poi such as Monuments, fountains, Markets, Parks, Parking…
+• Walls and fences
+• Benches
+• Waste baskets
+• Entrances to buildings
+• Road Access rights (pedestrian, cars , bicycles), Road quality, Road Materials …
+Well and a lot more see the wiki of openstreet map for exact information on available tags and there usage: https://wiki.openstreetmap.org/wiki/Tags
+===From Photometry===
+Photometry is perfect to get or correct and exact position of any object when mapping.
+
+You can use it to get the height, width Lenght of objects like Buildings, bridges or roads.
+
+With a detailey 3d construction you can also split a building in parts and start mapping Buildings in more details.
